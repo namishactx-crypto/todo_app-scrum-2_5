@@ -1,0 +1,37 @@
+Iteration 1
+============================================================
+
+(node:1435159) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+PASS ./app.test.js
+  validateTask
+    ✓ returns true for a normal non-empty string (2 ms)
+    ✓ returns true for a single character (1 ms)
+    ✓ returns false for an empty string
+    ✓ returns false for a whitespace-only string
+    ✓ returns true for a string with surrounding whitespace but non-empty content (1 ms)
+  sanitizeText
+    ✓ trims leading and trailing whitespace
+    ✓ returns an empty string for whitespace-only input
+    ✓ leaves already-clean text unchanged (1 ms)
+    ✓ trims tabs and newlines (1 ms)
+  addTask
+    ✓ returns true and appends one item for valid text (8 ms)
+    ✓ stores the sanitized text in the task span (2 ms)
+    ✓ returns false and adds nothing for an empty string
+    ✓ returns false and adds nothing for a whitespace-only string (1 ms)
+    ✓ clicking the delete button removes the task from the list (2 ms)
+    ✓ can add multiple tasks independently (2 ms)
+  createTaskElement
+    ✓ returns an <li> with class task-item (1 ms)
+    ✓ contains a span with the provided text
+    ✓ contains a delete button with correct aria-label
+    ✓ calls the onDelete callback when the button is clicked (2 ms)
+
+Test Suites: 1 passed, 1 total
+Tests:       19 passed, 19 total
+Snapshots:   0 total
+Time:        0.54 s, estimated 1 s
+Ran all test suites.
+Force exiting Jest: Have you considered using `--detectOpenHandles` to detect async operations that kept running after all tests finished?
+
